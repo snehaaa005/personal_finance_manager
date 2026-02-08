@@ -1,0 +1,176 @@
+User Guide
+Complete Python Personal Finance Manager
+
+Introduction
+
+The Complete Python Personal Finance Manager is a command-line based application designed to help users record daily expenses, store financial data safely, generate spending reports, analyze category-wise expenses, visualize data using charts, and perform backup and restore of data.
+
+This guide explains how to install, run, and use the system step-by-step.
+
+System Requirements
+
+Make sure the following are installed on your system:
+
+Python version 3.10 or higher
+pip (Python package manager)
+Required library: matplotlib
+
+Installation Steps
+
+Step 1: Download or clone the project
+
+git clone <your-github-repo-link>
+cd personal_finance_manager
+
+Step 2: Install dependencies
+
+pip install -r requirements.txt
+
+Step 3: Run the application
+
+python main.py
+
+After running this command, the main menu will appear on the screen.
+
+Main Menu Options
+
+When the program starts, the following menu is displayed:
+
+PERSONAL FINANCE MANAGER
+
+Add Expense
+
+View Expenses
+
+Reports
+
+Show Chart
+
+Backup Data
+
+Restore Data
+
+Exit
+
+Enter the number of the option you want to use and press Enter.
+
+How to Use Each Feature
+
+5.1 Add Expense
+
+Select option 1.
+You will be asked to enter the following details:
+
+Amount – must be a positive number
+Category – for example Food, Transport, Shopping, etc.
+Date – must be entered in YYYY-MM-DD format
+Description – a short note about the expense
+
+If the input is valid, the expense is saved in the CSV file and a success message is shown.
+
+5.2 View Expenses
+
+Select option 2.
+This displays all saved expenses from the data file.
+Each record shows amount, category, date, and description.
+
+5.3 Reports
+
+Select option 3.
+This option displays:
+
+Total expense
+Average expense
+Category-wise summary
+
+All values are calculated automatically from stored data.
+
+5.4 Show Chart
+
+Select option 4.
+This displays a bar chart of category-wise expenses to help visualize spending patterns.
+Matplotlib must be installed for this feature to work.
+Close the chart window to return to the menu.
+
+5.5 Backup Data
+
+Select option 5.
+This creates a backup copy of the expenses file to protect data from accidental loss.
+
+5.6 Restore Data
+
+Select option 6.
+This restores expenses from the backup file.
+This is useful if the original data is deleted or corrupted.
+
+5.7 Exit Program
+
+Select option 7 to safely close the application.
+
+Data Storage Details
+
+All expenses are stored in the file:
+
+data/expenses.csv
+
+Backup data is stored in:
+
+data/backup_expenses.csv
+
+CSV format is used because it is simple, lightweight, easy to read and write, and portable.
+
+Input Validation Rules
+
+Follow these rules to avoid errors:
+
+Amount must be greater than zero
+Date must follow YYYY-MM-DD format
+Required fields should not be left empty
+
+If invalid input is entered, the system will show an error message.
+
+Troubleshooting
+
+Problem: Program not running
+Solution: Check Python installation using the command
+python --version
+
+Problem: Chart not opening
+Solution: Install matplotlib using
+pip install matplotlib
+
+Problem: Expenses not saving
+Solution: Ensure the data folder exists and you have write permission.
+
+Frequently Asked Questions
+
+Q1. Can I edit an existing expense?
+Currently editing is not available. You can manually modify the CSV file if needed.
+
+Q2. Can I add new categories?
+Yes. You can type any category name while adding an expense.
+
+Q3. Is internet required to run the program?
+No. The application works completely offline.
+
+Future Enhancements
+
+Possible improvements include:
+
+Expense editing and deletion
+Budget limit alerts
+Graphical user interface
+Mobile application version
+Cloud data synchronization
+
+Support
+
+For issues or suggestions, contact the project author.
+
+Author name: Sneha
+Project name: Complete Python Personal Finance Manager
+
+Conclusion
+
+This user guide explained the installation process, menu options, feature usage, and troubleshooting steps.
+You can now confidently use the Personal Finance Manager to track and analyze daily expenses

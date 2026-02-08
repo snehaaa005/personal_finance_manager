@@ -1,0 +1,13 @@
+from src.expense import Expense
+from src.reports import total_expense, average_expense, category_summary
+
+def test_reports():
+    data = [
+        ["100", "Food", "2024-01-01", "Lunch"],
+        ["200", "Transport", "2024-01-02", "Bus"],
+        ["300", "Food", "2024-01-03", "Dinner"],
+    ]
+
+    assert total_expense(data) == 600
+    assert average_expense(data) == 200
+    assert category_summary(data)["Food"] == 400
